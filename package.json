@@ -1,0 +1,19 @@
+{
+  "name": "wonderla-park-management",
+  "version": "1.0.0",
+  "description": "Wonderla Park Management System",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "dependencies": {
+    "body-parser": "^1.20.2",
+    "cors": "^2.8.6",
+    "dotenv": "^16.6.1",
+    "express": "^4.22.1",
+    "express-session": "^1.19.0",
+    "mysql2": "^3.22.3",
+    "openai": "^6.35.0"
+  }
+}
